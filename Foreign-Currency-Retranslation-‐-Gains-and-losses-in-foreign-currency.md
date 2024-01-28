@@ -1,5 +1,5 @@
 ### Problem Statement
-For e.g. You have 1000 EUR, you buy 90,000 INR with EUR at 1 EUR = 90 INR.
+For e.g. You have 1000 EUR, you buy 90,000 INR at 1 EUR = 90 INR.
 After a period of time INR depreciates to 1 EUR = 100 INR.
 
 Net worth calculation via entries shows that you transferred 1000 EUR, so you have 1000 EUR now, notwithstanding the exchange rate of purchase.
